@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="frontpage">
+  <header>
+    <nav>
+      <div class="logo-wrapper">
+        <div class="logo">
+          <a href="index.html">
+            <img src="images/atlantis-logo.png" alt="logo">
+          </a>
+        </div>
+
+        <button id="darkmodebtn">
+          <img src="images/moon.png" alt="dark mode">
+        </button>
+      </div>
+
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Fakta</a></li>
+        <li><a class="menuItem" href="register.html">Bliv borger</a></li>
+      </ul>
+
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+
+  </header>
+
+  <section id="main-disclamer">
+    <div id="main-disclamer-content">
+      <img id="atlantisforside" src="images/atlantis-forside1.png" alt="atlantis-forside">
+      <div>
+        <h1 id="forsideh1">Atlantis er vendt tilbage!</h1>
+        <p id="indexp" class="sub">
+          Atlantis er kommet op til overfladen igen. Hvad skal der ske nu?!
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <main>
+    <div class="content-grid">
+      <section id="news">
+        <article class="daily-news">
+          <img src="images/seahorse.png" alt="seahorse">
+          <div class="daily-text">
+            <h2>Se deres fantastiske bygninger!</h2>
+            <p>
+              Læs om deres videnskabelige bygninger og hvem Atlantis-beboerne er!
+            </p>
+            <a class="cta_btn" href="instruction.html">
+              Se mere
+            </a>
+          </div>
+        </article>
+
+        <article class="daily-news">
+          <img src="images/starfish.png" alt="starfish">
+          <div class="daily-text">
+            <h2>Meld dig til!</h2>
+            <p>
+              Vil du være ny Atlantis-beboer?
+            </p>
+            <a class="cta_btn" href="register.html">
+              Se mere
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section id="breaking">
+        <article class="breaking-news">
+          <h3>Fund i Atlantis</h3>
+          <p>Der er fundet ting fra andre lande i Atlantis.</p>
+          <button popovertarget="artikel_popover1">
+            Se mere
+          </button>
+        </article>
+
+        <article class="breaking-news">
+          <h3>Muslinger bliver brugt til alt.</h3>
+          <p>De bruger dem som våben, men også smykker!</p>
+          <button popovertarget="artikel_popover2">
+            Se mere
+          </button>
+        </article>
+
+        <article class="breaking-news">
+          <h3>Ingen dyr gør dem noget</h3>
+          <p>Er Atlantis-beboerne overhoved onde?</p>
+          <button popovertarget="artikel_popover3">
+            Se mere
+          </button>
+        </article>
+
+      </section>
+    </div>
+
+    <div id="artikel_popover1" popover="">
+      <img src="images/eye.png" alt="">
+      <p>Græske genstaande fundet i Atlantis.</p>
+    </div>
+
+    <div id="artikel_popover2" popover="">
+      <img src="images/shell.png" alt="">
+      <p>Vidunderlige ting at finde under vamdet.</p>
+    </div>
+
+    <div id="artikel_popover3" popover="">
+      <img src="images/delfin.png" alt="">
+      <p> Atlantis-beboerne er venner med havets dyr.</p>
+    </div>
+
+  </main>
+
+  <footer>
+
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

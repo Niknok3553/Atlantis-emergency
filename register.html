@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div class="logo-wrapper">
+        <div class="logo">
+          <a href="index.html">
+            <img src="images/atlantis-logo.png" alt="logo">
+          </a>
+        </div>
+
+        <button id="darkmodebtn">
+          <img src="images/moon.png" alt="dark mode">
+        </button>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Fakta</a></li>
+        <li><a class="menuItem" href="register.html">Bliv borger</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>INDBERET</h1>
+    <div class="register-layout">
+
+      <section class="signup-page">
+        <div class="form-box">
+          <form method="post" id="signupForm">
+            <h2 class="register-tilmelding">Tilmelding som borger i Atlantis</h1>
+              <label>Navn</label>
+              <input type="text" id="navn">
+
+              <p class="navn-fejl" style="display:none;">Du skal skrive dit navn</p>
+
+              <label>Email</label>
+              <input type="email" id="email">
+
+              <p class="email-fejl" style="display:none;">Du skal skrive en E-mail</p>
+
+              <label>Hvor vil du bo?</label>
+              <select id="land">
+                <option value="">Vælg et sted</option>
+                <option value="Atlantis">Atlantis</option>
+                <option value="Forblive">Forblive hvor du er</option>
+              </select>
+
+              <p class="land-fejl" style="display:none;">Du skal vælge hvor du vil bo henne</p>
+
+              <label>Har du pakket?</label>
+              <div class="checkbox-group">
+                <input type="checkbox" id="ordbog">
+                <label for="ordbog">Ordbog</label>
+              </div>
+
+              <div class="checkbox-group">
+                <input type="checkbox" id="dykkerbriller">
+                <label for="dykkerbriller">Dykkerbriller</label>
+              </div>
+
+              <label>Er du i al hemmelighed en alien?</label>
+              <div class="radio-group">
+                <input type="radio" name="trust" id="ja">
+                <label for="ja">JA!</label>
+
+                <input type="radio" name="trust" id="nej">
+                <label for="nej">Neeej...</label>
+              </div>
+              <p id="popup" style="display:none;">Tak for tilmeldingen!</p>
+              <button type="button" id="tilmeldbtn">Tilmeld</button>
+          </form>
+        </div>
+      </section>
+      <section id="form-summary">
+        <h2>Summary</h2>
+        <article>
+          <p>Opsumering</p>
+        </article>
+      </section>
+    </div>
+  </main>
+  <footer>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

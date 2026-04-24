@@ -1,0 +1,104 @@
+/* LAYOUT FOR MAIN CONTENT */
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  margin: 0 auto;
+}
+main {
+  display: grid;
+  row-gap: 1rem;
+}
+main > *:not(:first-child) {
+  margin: 0 1rem;
+}
+main {
+  grid-template-rows: min-content min-content 1fr min-content;
+}
+#instruction main {
+  grid-template-rows: min-content min-content min-content 1fr min-content;
+}
+#intruction main,
+#register main {
+  display: grid;
+  row-gap: 1rem;
+}
+#instruction main > *:not(:first-child),
+#register main > *:not(:first-child) {
+  margin: 0 1rem;
+}
+/* LAYOUT FOR HEADER AND FOOTER */
+footer {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+}
+
+header {
+  display: block;
+}
+header nav,
+footer nav {
+  grid-column: 2 / 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav > * {
+  flex: initial;
+}
+nav ul {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+header ul {
+  height: 100%;
+  width: clamp(175px, 50%, 300px);
+}
+footer ul {
+  flex-direction: column;
+  padding-left: 1rem;
+}
+
+/* LAYOUT FOR SECTIONS */
+#frontpage main {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+}
+#frontpage main > * {
+  grid-column: 2 / 3;
+}
+#frontpage .fullwidth {
+  background-color: rgb(49, 216, 163);
+  grid-column: 1 / -1;
+
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+}
+#frontpage .fullwidth > * {
+  grid-column: 2 / 3;
+}
+.grid_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.grid_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+@media (width > 600px) {
+  #instruction > main,
+  #register > main {
+    grid-template-columns: 5fr 3fr;
+    grid-template-rows: auto auto 1fr auto;
+
+    .qr {
+      order: 1;
+    }
+
+    h1 {
+      grid-column: 1 / -1;
+    }
+  }
+}
