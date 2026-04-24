@@ -77,7 +77,6 @@ header {
   position: relative;
   width: 1400px;
   height: auto;
-  right: 100px;
 }
 #forsideh1 {
   position: absolute;
@@ -90,8 +89,8 @@ header {
 }
 #indexp {
   position: absolute;
-  top: 200px;
-  left: 400px;
+  top: 100px;
+  left: 450px;
   font-size: 20px;
   z-index: 2;
   text-align: center;
