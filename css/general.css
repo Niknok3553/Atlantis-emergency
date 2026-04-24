@@ -74,24 +74,28 @@ header {
   position: relative;
 }
 #atlantisforside {
+  position: relative;
   width: 1400px;
   height: auto;
+  right: 100px;
 }
 #forsideh1 {
   position: absolute;
-  top: 100px;
-  left: 1000px;
+  top: 10px;
+  left: 200px;
   z-index: 2;
   color: var(--primary-color);
   text-transform: uppercase;
+  text-shadow: 2px 2px 5px rgb(102, 196, 222);
 }
 #indexp {
   position: absolute;
-  top: 400px;
-  left: 1050px;
+  top: 200px;
+  left: 400px;
   font-size: 20px;
   z-index: 2;
   text-align: center;
+  text-shadow: 2px 2px 5px rgb(102, 196, 222);
 }
 
 main section {
